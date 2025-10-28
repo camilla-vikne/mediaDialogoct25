@@ -1,3 +1,23 @@
+/*
+#dialouge-div
+#my-dialogue
+*/
+#dialouge-div{
+    height: 300px;
+    width: 300px;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#my-dialogue{
+    height: 300px;
+    width: 300px;
+    background-color: lightcoral;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 video{
  width: 500px;
  border-radius: 20px

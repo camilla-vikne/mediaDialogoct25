@@ -11,6 +11,17 @@
         <h1>Media and Dialog</h1>
     </header>
     <main>
+        <div id="dialouge-div">
+            <button onclick="document.getElementById('dialog').showModal()">Open me!</button>
+            
+            <dialog id="dialog">
+                <div id="my-dialogue">
+                    <img src="./assets/pauline-loroy-e3QBr3Ia_Mo-unsplash.jpg" width="200px" height="200px">
+                <button onclick="document.getElementById('dialog').close()">Close me!</button>
+                </div>
+            </dialog>
+            
+        </div>
         <section id="videosection">
             <video controls loop muted autoplay poster="./assets/pauline-loroy-e3QBr3Ia_Mo-unsplash.svg">
                 <source src="./assets/mov_bbb.mp4" type="video/mp4">
@@ -25,6 +36,12 @@
             </audio>
             <a href="./assets/audio.mp3">Download this song!</a>
         </section>
+<section id="iframe1">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d319.60225782183585!2d5.333136833201271!3d60.386163765361786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x463cfb988852a0bd%3A0x79b56c28dee3129b!2sJobloop%20AS!5e0!3m2!1sno!2sno!4v1761641531493!5m2!1sno!2sno" width="250" height="250" style="border:5px solid red;" allowfullscreen="" loading="eager" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+<section id="iframe2">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=Sc8715_AvdJxQyrA" title="YouTube video player" frameborder="1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
     </main>
     <footer></footer>
 </body>
